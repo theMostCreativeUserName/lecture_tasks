@@ -1,0 +1,7 @@
+[kernel] Parsing min_pos_sorted_array.c (with preprocessing)
+[rte:annot] annotating function min_pos_array
+[wp] Running WP plugin...
+[wp] 38 goals scheduled
+[wp] Proved goals:   38 / 38
+  Qed:            20
+  Alt-Ergo :      18 (10ms-19ms-32ms)

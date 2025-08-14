@@ -1,0 +1,7 @@
+[kernel] Parsing wp6.c (with preprocessing)
+[wp] Running WP plugin...
+[rte:annot] annotating function f
+[wp] 14 goals scheduled
+[wp] Proved goals:   14 / 14
+  Qed:            10
+  Alt-Ergo :       4

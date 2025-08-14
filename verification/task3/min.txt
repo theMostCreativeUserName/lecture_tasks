@@ -1,0 +1,7 @@
+[kernel] Parsing min.c (with preprocessing)
+[rte:annot] annotating function min
+[wp] Running WP plugin...
+[wp] 6 goals scheduled
+[wp] Proved goals:    6 / 6
+  Qed:             4
+  Alt-Ergo :       2

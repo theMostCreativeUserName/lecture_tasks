@@ -1,0 +1,6 @@
+[kernel] Parsing wp1.c (with preprocessing)
+[wp] Running WP plugin...
+[wp] Warning: Missing RTE guards
+[wp] 3 goals scheduled
+[wp] Proved goals:    3 / 3
+  Qed:             3

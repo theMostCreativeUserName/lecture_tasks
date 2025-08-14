@@ -1,0 +1,7 @@
+[kernel] Parsing min_array.c (with preprocessing)
+[rte:annot] annotating function min_array
+[wp] Running WP plugin...
+[wp] 39 goals scheduled
+[wp] Proved goals:   39 / 39
+  Qed:            22
+  Alt-Ergo :      17 (9ms-16ms-33ms)
